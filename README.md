@@ -1,89 +1,62 @@
 # Hi, I'm Connor Sequeira 👋
 
-🎓 Mechatronics Engineering student at the University of Waterloo  
-🤖 Software Team Member at WATonomous  
-💻 Interested in robotics, computer vision, AI, and autonomous systems  
-⚙️ Passionate about building real-world engineering projects that combine software and hardware  
+🎓 Mechatronics Engineering at the University of Waterloo, Minor in Artificial Intelligence (expected 2028)  
+🤖 I design and build robot cells: CAD, frames, tooling, pneumatics, wiring, controls and machine vision  
+🚗 Software team member at WATonomous  
+⚙️ I like building real machines where the mechanical design, electronics and software all have to work together
 
----
-
-## 🚧 Current Project — ROS2 Computer Vision Authentication System
-
-I'm currently developing a **ROS2-based computer vision project** that uses **hand tracking and gesture recognition** to create a new form of password authentication.
-
-The idea is to move beyond traditional passwords by allowing users to authenticate through:
-- Dynamic hand gestures
-- Motion sequences
-- Spatial movement patterns
-- Real-time vision-based tracking
-
-### Current Focus
-- ROS2 node architecture
-- Hand landmark detection
-- Gesture sequence recognition
-- Real-time camera processing
-- Authentication logic and security concepts
-
-This project is helping me strengthen my understanding of:
-- ROS2
-- Computer vision pipelines
-- Python development
-- Robotics software architecture
-- Human-computer interaction
-
----
-
-## 🛠️ Skills & Interests
-
-### Robotics & Automation
-- ROS2
-- Robot programming
-- Industrial automation
-- Computer vision systems
-- Sensor integration
-- Autonomous systems
-
-### Programming
-- Python
-- C++
-- HTML/CSS
-- Arduino development
-
-### Engineering Tools
-- SolidWorks
-- Git & GitHub
-- Linux / WSL
-- Mech-Mind
-- Universal Robots
-- FANUC robots
+🌐 [Portfolio](https://www.connorsequeira.com) · 💼 [LinkedIn](https://ca.linkedin.com/in/connor-sequeira-202a272b6) · 📄 [Résumé](https://www.connorsequeira.com/assets/Connor.Sequeira.Resume.pdf) · 🧠 [Lessons learned](https://www.connorsequeira.com/lessons/)
 
 ---
 
 ## 🔬 Experience
 
-### WATonomous
-Currently working on the software side of the team, contributing toward autonomous robotics and self-driving system development while expanding my experience in robotics software workflows and collaborative development.
+### Mechatronics Intern, Robotic Cells · Relling Systems (Fall 2026)
+Robotics startup, San Francisco
+- Took a two-robot deburring cell from first CAD to a running system: extrusion frame, fixtures, end-of-arm tooling, pneumatics and the complete wiring
+- Laid out the cell in Onshape for reach and interference, and simulated it in NVIDIA Isaac Sim and Gemini
+- Designed a self-centering pneumatic fixture, using FEA and printed prototypes to remove flex
+- Wired the robot I/O, EtherNet/IP, cabinet power and machine-safety circuit; led the control-panel redesign for UL 508A readiness
+- Brought up a vision-guided robotic finishing process: tool mounting and wiring, stereo and camera-to-robot calibration, and the test rig
+- Designed, soldered and tested a KiCad stepper-driver PCB
 
-### Automation Engineering Co-op
-Previously worked in industrial automation environments involving:
-- Collaborative robots
-- 3D vision systems
-- Pick-and-place automation
-- Robot troubleshooting
-- Manufacturing process optimization
+*This work is under NDA, so the portfolio shows generic concept illustrations rather than real photos or CAD.*
+
+### Robotics & Automation Co-op · A. Berger Precision (2024–2026, three terms)
+- Cut UR5e bin-picking and machine-loading cycle time from **21.3 s to 6.7 s**
+- Raised Mech-Mind 3D vision recognition confidence from **60% to 90%** by retraining on images from the cell
+- Integrated FANUC CRX handling and safety devices on an AI vision inspection cell
+- Redesigned failing magnetic gripper tooling with FEA
+
+### Engineering Assistant · Armacell Canada (2024)
+- Designed an adjustable traceability-printer mount for a production line
 
 ---
 
-## 📌 Areas I'm Exploring
-- Robotics software engineering
-- AI-assisted robotics
-- Autonomous navigation
-- Computer vision
-- Embedded systems
-- Machine learning for robotics
+## 🛠️ Skills
+
+**Robotics & vision:** collaborative robot arms, cell integration, simulation (Isaac Sim), 3D vision, camera calibration  
+**Controls & electrical:** industrial wiring and I/O, machine safety, UL 508A panels, pneumatics, EtherNet/IP, PCB design  
+**Mechanical:** CAD (Onshape, SolidWorks, Fusion 360), FEA, fixtures, end-of-arm tooling, frames, 3D printing  
+**Software & AI:** Python, C/C++, Arduino, computer vision (OpenCV), machine learning (PyTorch), Git, Linux
 
 ---
 
-## 📫 Connect With Me
-🌐 Portfolio: https://www.connorsequeira.com  
-💼 LinkedIn: https://www.linkedin.com/in/YOUR-LINK-HERE
+## 📂 Projects
+
+| Project | What it is | Link |
+|---|---|---|
+| Handwritten digit recognition | PyTorch CNN trained on MNIST, with an interactive drawing demo | [repo](https://github.com/ConnorSequeira/handwritten-digit-recognition-pytorch) |
+| Arduino smart garage door | Sensor, state-machine and servo control loop with LCD and LED feedback | [repo](https://github.com/ConnorSequeira/arduino-smart-garage-door-opener) |
+| PrecisionMOTION robotic hand | Robotic hand that turns real-time user input into finger motion | [portfolio](https://www.connorsequeira.com/projects/precisionmotion/) |
+| TRON haptic glove | Wearable VR glove with motor-driven finger resistance and IMU input | [portfolio](https://www.connorsequeira.com/projects/tron-haptics/) |
+| AUTOlathe | Team lathe that carves user-drawn profiles into foam with rack-and-pinion axes | [portfolio](https://www.connorsequeira.com/projects/autolathe/) |
+
+### 🗓️ Planned for 2027
+- **ROS2 object tracking:** camera-based tracking to build ROS2 and robotics software skills
+- **Gestura:** IMU-based wearable control for a drone
+
+---
+
+## 📌 What I'm aiming for
+Robotics roles where I can work across the whole system: mechanisms and tooling, sensing and vision, and the controls that tie them together.
